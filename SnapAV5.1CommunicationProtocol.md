@@ -105,7 +105,6 @@ response: {"type":"in_output_settings","status":200,"deviceName":"xxx","settingI
                             
 }
 ```
-<br>
 ### `set page info`
 ```
 request: {"type":"in_output_settings","token":"xxx","direction":"put","section":"all","changed_item":
